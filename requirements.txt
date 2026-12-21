@@ -1,0 +1,14 @@
+pymavlink
+pandas
+streamlit
+plotly
+numpy
+watchdog
+zai-sdk>=0.0.4
+sniffio
+pyulog
+scikit-learn
+scipy
+# --- 可选: 仅消融实验 (ablation_gru.py / results 对比图) 需要 ---
+# torch
+# matplotlib
